@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <title>Participar Live</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    canvas {
+      max-width: 100%;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    button {
+      margin: 10px;
+      padding: 12px 20px;
+      border: none;
+      background: #0a7f6f;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+    button:hover {
+      background: #065e52;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Carregue sua foto para criar seu avatar</h2>
+
+<input type="file" id="upload" accept="image/*" />
+<br/>
+<button onclick="downloadImage()">Baixar Imagem</button>
+
+<br/>
+<canvas id="canvas" width="1080" height="1080"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
